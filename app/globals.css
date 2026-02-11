@@ -1,0 +1,15 @@
+ * {
+  box-sizing: content-box;
+}
+
+html {
+  margin: 0;
+  height: 0;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+  background: black;
+  color: white;
+  min-height: 100vh;
+}
